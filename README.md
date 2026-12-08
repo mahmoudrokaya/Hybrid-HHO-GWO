@@ -1,40 +1,116 @@
 # Hybrid HHO-GWO: A Lightweight Optimization Framework for IoT Intrusion Detection
 
+[![Zenodo — Revised Research Materials](https://zenodo.org/badge/DOI/10.5281/zenodo.24983648.svg)](https://doi.org/10.5281/zenodo.24983648)
+[![Zenodo — Original Experimental Materials](https://zenodo.org/badge/DOI/10.5281/zenodo.23212241.svg)](https://doi.org/10.5281/zenodo.23212241)
+[![License: MIT](https://img.shields.io/badge/Software%20License-MIT-yellow.svg)](https://opensource.org/license/mit)
+[![Research Materials: CC BY 4.0](https://img.shields.io/badge/Research%20Materials-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 ## Overview
 
-This repository contains the official implementation of the paper:
+This repository contains the official implementation, experimental results, supplementary analyses, and reproducibility materials accompanying the research manuscript:
 
 > **Hybrid HHO-GWO: A Lightweight Optimization Framework for Simultaneous Feature Selection and Classifier Optimization in IoT Intrusion Detection**
 
-The proposed framework introduces a hybrid metaheuristic optimization strategy that combines **Harris Hawks Optimization (HHO)** and **Grey Wolf Optimization (GWO)** to simultaneously optimize:
+**Journal:** Applied Artificial Intelligence  
+**Manuscript ID:** 266261186
 
-- informative feature selection,
-- classifier hyperparameters,
-- lightweight model construction,
+The proposed framework introduces a hybrid metaheuristic optimization strategy combining **Harris Hawks Optimization (HHO)** and **Grey Wolf Optimization (GWO)** to jointly optimize:
 
-while preserving high intrusion-detection performance for deployment in resource-constrained Internet of Things (IoT) environments.
+- Informative feature selection.
+- Classifier selection.
+- Classifier hyperparameters.
+- Lightweight model construction.
 
-Unlike conventional intrusion detection systems that optimize feature selection or classifier parameters independently, the proposed framework jointly optimizes both components, producing compact, computationally efficient, and highly accurate intrusion-detection models suitable for edge computing.
+The framework investigates the trade-offs between predictive performance, feature compactness, computational efficiency, and deployment suitability in Internet of Things (IoT) intrusion detection.
 
----
-
-# Highlights
-
-- Hybrid Harris Hawks Optimization + Grey Wolf Optimization
-- Joint feature selection and hyperparameter optimization
-- Lightweight Random Forest / Extra Trees optimization
-- Packet-based and Flow-based traffic evaluation
-- Edge deployment suitability analysis
-- Robustness evaluation across unseen attack families
-- Fully reproducible experimental pipeline
-- Publication-quality tables, figures, reports, and Excel summaries
+The experimental investigation includes independent packet-based and flow-based modeling, matched-budget optimizer comparisons, capture-held-out evaluation, statistical uncertainty analysis, unseen attack-family evaluation, external dataset transfer, and physical Raspberry Pi 5 benchmarking.
 
 ---
 
-# Repository Structure
+## Repository Update — December 8, 2026
 
-```
-Hybrid-HHO-GWO/
+**The additional research materials associated with the revised manuscript have been uploaded to GitHub and published as a new version of the Zenodo research archive.**
+
+All nine newly generated supplementary ZIP archives are available in the GitHub `output` branch and in the published Zenodo revision record.
+
+The updated research materials include:
+
+- Additional experimental implementations.
+- Capture-file-held-out packet and flow evaluations.
+- Matched-budget optimizer comparisons.
+- Feature-only and hyperparameter-only ablation studies.
+- Fitness-weight sensitivity analyses.
+- Multiple-seed statistical evaluations.
+- Capture-level confidence intervals.
+- Feature-selection stability measurements.
+- Nested validation and decision-threshold optimization.
+- False-positive and detection-recall trade-off analyses.
+- Cross-dataset generalization evaluation.
+- Class-prevalence sensitivity analysis.
+- Random measurement-loss sensitivity analysis.
+- Physical Raspberry Pi 5 benchmarking.
+- Reconstructed flow prediction records.
+- Updated publication figures and supplementary tables.
+- Extended unseen attack-family evaluations.
+
+The original six experiments are retained through the preceding Zenodo record for historical reproducibility and comparison with the additional evaluation protocols.
+
+---
+
+## Access to Code, Experimental Results, and Research Materials
+
+The implementation and experimental materials are distributed through GitHub and versioned Zenodo records.
+
+| Resource | Description | Access |
+|---|---|---|
+| GitHub repository | Main repository and project documentation | [GitHub](https://github.com/mahmoudrokaya/Hybrid-HHO-GWO) |
+| GitHub output branch | Nine newly generated supplementary ZIP archives | [Output branch](https://github.com/mahmoudrokaya/Hybrid-HHO-GWO/tree/output) |
+| Zenodo v3 | Revised experimental materials, Tables S1–S4, and Supplements S5–S12 | [10.5281/zenodo.24983648](https://doi.org/10.5281/zenodo.24983648) |
+| Zenodo v2 | Original experimental archive, including the six original scripts | [10.5281/zenodo.23212241](https://doi.org/10.5281/zenodo.23212241) |
+| Zenodo initial release | Initial public software release | [10.5281/zenodo.21225009](https://doi.org/10.5281/zenodo.21225009) |
+| Zenodo concept DOI | Persistent identifier covering all published versions | [10.5281/zenodo.21225008](https://doi.org/10.5281/zenodo.21225008) |
+
+For reproducibility and academic citation, users should cite the version-specific DOI corresponding to the research materials used.
+
+The recommended DOI for the revised experimental materials is:
+
+**https://doi.org/10.5281/zenodo.24983648**
+
+---
+
+## Highlights
+
+- Hybrid Harris Hawks Optimization and Grey Wolf Optimization.
+- Joint feature selection and hyperparameter optimization.
+- Random Forest and Extra Trees classifier optimization.
+- Independent packet-based and flow-based traffic evaluation.
+- Capture-file-held-out evaluation protocols.
+- Matched-budget optimizer benchmarking.
+- Statistical uncertainty and feature-selection stability analysis.
+- Workstation computational-efficiency assessment.
+- Physical Raspberry Pi 5 benchmarking.
+- Unseen attack-family and cross-dataset evaluation.
+- Decision-threshold and false-positive trade-off analysis.
+- Reproducibility-oriented experimental pipeline.
+- Publicly archived implementations, predictions, tables, figures, and reports.
+- Versioned research materials with checksum-based integrity verification.
+
+---
+
+## Repository and Research Archive Structure
+
+The research materials are organized into the six original experiments and the additional supplementary experiments associated with the revised manuscript.
+
+### Original Experimental Implementation
+
+The six original experimental scripts are available in the `Codes` directory of the `CIC IoT.zip` archive deposited at:
+
+https://doi.org/10.5281/zenodo.23212241
+
+The original archive follows the experimental structure below:
+
+```text
+CIC IoT/
 │
 ├── Codes/
 │   ├── Experiment_1_CICIoT_Dataset_Audit_Attack_Selection.py
@@ -46,386 +122,18 @@ Hybrid-HHO-GWO/
 │
 ├── Data/
 │
-├── Outputs/
-│   ├── Experiment1/
-│   ├── Experiment2/
-│   ├── Experiment3/
-│   ├── Experiment4/
-│   ├── Experiment5/
-│   └── Experiment6/
-│
-├── README.md
-├── LICENSE
-└── requirements.txt
+└── Outputs/
+    ├── Experiment1/
+    ├── Experiment2/
+    ├── Experiment3/
+    ├── Experiment4/
+    ├── Experiment5/
+    └── Experiment6/
 ```
 
----
+The original implementation is preserved to support historical reproducibility and comparison with the additional revision experiments.
 
-# Dataset
+### Revised Experimental Materials
 
-The experiments use the **CICIoT2023** benchmark dataset.
+The following nine supplementary ZIP archives are available through both the GitHub `output` branch and the Zenodo v3 record:
 
-The dataset contains
-
-- Packet-Based traffic
-- Flow-Based traffic
-- 33 attack subtypes
-- 7 attack families
-- Benign traffic
-
-Attack families include
-
-- DDoS
-- DoS
-- Mirai
-- Reconnaissance
-- Spoofing
-- Web-Based
-- Brute Force
-
-Both packet-based and flow-based branches are processed independently throughout all experiments because they exhibit distinct structural characteristics and predictive behavior. :contentReference[oaicite:3]{index=3}
-
----
-
-# Methodology
-
-The proposed framework consists of six sequential experiments.
-
-## Experiment 1 — Dataset Audit and Attack Selection
-
-Purpose
-
-- audit CICIoT2023
-- inspect attack distributions
-- compare packet vs flow branches
-- analyze feature schemas
-- evaluate missing values
-- determine suitable attack families
-
-Outputs
-
-- dataset summaries
-- feature inventory
-- attack distributions
-- packet-flow comparison
-- missing-value analysis
-
----
-
-## Experiment 2 — Baseline DDoS Detection
-
-Baseline classifiers
-
-- Random Forest
-- Extra Trees
-- Logistic Regression
-
-Evaluation metrics
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
-
-Purpose
-
-Establish baseline performance before feature optimization.
-
----
-
-## Experiment 3 — Feature Selection Benchmark
-
-Feature-selection methods
-
-- All Features
-- Mutual Information
-- Random Forest Importance
-- Harris Hawks Optimization (HHO)
-- Grey Wolf Optimization (GWO)
-- Hybrid HHO-GWO
-
-Metrics
-
-- Accuracy
-- Macro-F1
-- ROC-AUC
-- Feature reduction
-- Optimization time
-
-Purpose
-
-Evaluate whether Hybrid HHO-GWO provides better compactness while preserving predictive performance.
-
----
-
-## Experiment 4 — Proposed Hybrid HHO-GWO Framework
-
-Core contribution of the paper.
-
-Simultaneously optimizes
-
-- feature subset
-- classifier selection
-- classifier hyperparameters
-
-Optimization variables
-
-- feature subset
-- number of estimators
-- maximum tree depth
-- minimum split size
-- minimum leaf size
-- maximum feature ratio
-- classifier type
-
-Evaluation
-
-- Accuracy
-- Macro-F1
-- Recall
-- False Positive Rate
-- ROC-AUC
-- Feature reduction
-- Training time
-- Inference time
-- Optimization history
-
----
-
-## Experiment 5 — Lightweight Edge Suitability
-
-Evaluates deployment feasibility on edge devices.
-
-Compared models
-
-- Full-feature model
-- Hybrid HHO-GWO optimized model
-
-Measured
-
-- Peak memory
-- Model size
-- CPU inference latency
-- Training time
-- Inference time
-- Latency per sample
-- Accuracy retention
-- Macro-F1 retention
-
----
-
-## Experiment 6 — Robustness Across Attack Categories
-
-Training
-
-- DDoS
-- Benign
-
-Testing
-
-- DoS
-- Mirai
-- Recon
-- Spoofing
-- Web-Based
-- Brute Force
-
-Purpose
-
-Evaluate cross-family generalization capability.
-
----
-
-# Hybrid HHO-GWO Optimization
-
-The proposed optimizer combines
-
-### Harris Hawks Optimization
-
-Provides
-
-- adaptive exploration
-- local exploitation
-- escape from local minima
-
-### Grey Wolf Optimization
-
-Provides
-
-- leadership-guided search
-- global convergence
-- exploitation of promising regions
-
-The hybrid algorithm combines both search strategies to simultaneously optimize feature subsets and classifier configurations, producing lightweight yet highly accurate intrusion-detection models. :contentReference[oaicite:4]{index=4}
-
----
-
-# Experimental Pipeline
-
-```
-Dataset Audit
-        │
-        ▼
-Baseline Classification
-        │
-        ▼
-Feature Selection Benchmark
-        │
-        ▼
-Hybrid HHO-GWO Optimization
-        │
-        ▼
-Lightweight Edge Evaluation
-        │
-        ▼
-Cross-Attack Robustness Analysis
-```
-
----
-
-# Main Contributions
-
-- Structural analysis of CICIoT2023
-- Independent packet-based and flow-based modeling
-- Hybrid HHO-GWO optimization
-- Joint feature selection and hyperparameter optimization
-- Lightweight IDS construction
-- Edge deployment evaluation
-- Cross-family robustness validation
-- Fully reproducible experimental pipeline
-
-These contributions collectively address predictive performance, computational efficiency, deployment feasibility, and robustness within a unified cyber-defense framework. :contentReference[oaicite:5]{index=5}
-
----
-
-# Requirements
-
-Python 3.10+
-
-Main libraries
-
-```
-numpy
-pandas
-scikit-learn
-matplotlib
-scipy
-pathlib
-pickle
-json
-```
-
-Install
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-# Running the Experiments
-
-Execute sequentially.
-
-```bash
-python Experiment_1_CICIoT_Dataset_Audit_Attack_Selection.py
-```
-
-```bash
-python Experiment_2_Baseline_DDoS_vs_Benign_Classification.py
-```
-
-```bash
-python Experiment_3_Feature_Selection_HHO_GWO_Hybrid.py
-```
-
-```bash
-python Experiment_4_Proposed_Hybrid_HHO_GWO_Lightweight_Model.py
-```
-
-```bash
-python Experiment_5_Lightweight_Edge_Suitability.py
-```
-
-```bash
-python Experiment_6_Robustness_Across_Attack_Categories.py
-```
-
----
-
-# Generated Outputs
-
-Each experiment automatically creates
-
-```
-tables/
-figures/
-reports/
-Excel workbooks/
-CSV summaries/
-Markdown reports/
-```
-
-Outputs include
-
-- feature-selection results
-- optimization history
-- confusion matrices
-- ROC statistics
-- classification reports
-- robustness analysis
-- edge deployment metrics
-- publication-ready figures
-
----
-
-# Reproducibility
-
-All experiments use
-
-- fixed random seed
-- identical preprocessing
-- consistent train/test splitting
-- branch-independent evaluation
-- automated result generation
-
-Each experiment is self-contained and can be executed independently.
-
----
-
-# Citation
-
-If you use this repository, please cite:
-
-```
-Mahmoud Rokaya,
-Hybrid HHO-GWO: A Lightweight Optimization Framework for Simultaneous Feature Selection and Classifier Optimization in IoT Intrusion Detection,
-2026.
-```
-
----
-
-# License
-
-This repository is released under the MIT License.
-
----
-
-# Contact
-
-**Dr. Mahmoud Rokaya**
-
-Associate Professor
-
-College of Computers and Information Technology
-
-Taif University
-
-Saudi Arabia
-
-GitHub:
-https://github.com/mahmoudrokaya
-
-Email:
-baselmah@yahoo.com
