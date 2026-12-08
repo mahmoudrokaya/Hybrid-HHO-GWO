@@ -1,0 +1,13 @@
+b73cdc281d55ae1f4a8e15efe882c0a1586148e2151796ba7f9dc33dbb0d830f  CIC IoT.zip
+7964b96e58f8e8dfa7f0f46c715e7a763c52732a4dc1ebc0ceab76c3e424f955  Figures and supplementary tables.zip
+daf2d29089e4eb2fcf4c203a3bb37eef380ec7cb53185154e3f55586b3575eeb  LICENSE-DATA-CC-BY-4.0.txt
+3fed3d7b5974838b0cfca38bbe0556dec67545c4a382f6b77f9b17cce0672dcd  LICENSE-SOFTWARE-MIT.txt
+afeb4b9cc9a47b0cbb2153a125364ac5aeb9155483a2927daf99c33ecaa21655  README - revision materials.txt
+afe47c9b8428b0d8b4cb06cbef274d104eb1254596877bfa08435c0cb513bbff  Supplement S10 - packet ablations and sensitivity.zip
+c07b50dde35390c226d6f3c866bb590b18d4d0f8beebb97ce7d2bad58838f6d7  Supplement S11 - Experiment 4 flow prediction replay.zip
+daecaece5598a63e5d10e428291c5c9d69591ab28ed8de8c3f30a48aed8d369a  Supplement S12 - transfer to six unseen packet attack families.zip
+6a6c321b58d1904d748fa784651cd48f089a7678b07ac0ac56452cfd78491d29  Supplement S5 - flow experiment.zip
+1b40445566956de00cfb7794d81444d2c5b12d067af1e16a2fc08afcd9c90eaf  Supplement S6 - flow threshold follow-up.zip
+96d1d5dc15568ba3e1e46379d322d0bac2cddcbe91aee3bef13dee676dc79af4  Supplement S7 - flow false-positive trade-off.zip
+4bd3f586611581cacadc5e11cf895455b604e3af3b3149049541428fea8ac1f6  Supplement S8 - additional reviewer experiments.zip
+b7fc8947fa119345c5a4a558afc2a9e24afb678e89df3e919fe0293172ddfa06  Supplement S9 - capture-held-out packet experiment.zip
